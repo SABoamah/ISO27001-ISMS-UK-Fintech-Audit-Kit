@@ -60,7 +60,22 @@ python tools/new_company.py --name "Demo Payments" --prefix DP --out ../demo-ism
 Use --append instead of --out to append a validated follow-up to the action log in a working copy. Update the narrative and register separately. The HTML is a frozen presentation of the original case. The blank starter contains CSV headings, the control catalogue and writing prompts. It intentionally contains no AsterPay findings.
 
 ## Limits and credit
+## Project disclaimer
 
-The [UK source notes](docs/18-sources.md) identify the regulatory assumptions. Automated checks verify data relationships and arithmetic, not compliance or the truth of evidence.
+This project demonstrates a practical implementation of
+ISO 27001:2022 within a fictional UK fintech organisation.
 
-Project structure inspired by [Daksh Shah’s reference repository](https://github.com/dakshshah9135/iso27001-isms-audit-kit). This UK case, scripts, working control labels and examples were written independently. No standard text or third-party code is bundled. No publication licence is granted for the portfolio by default.
+All organisational information, risk assessments,
+control testing, audit findings and supporting evidence
+are simulated for educational and professional
+portfolio purposes.
+
+## Author
+
+**Samuel Addo-Boamah**
+
+Governance, Risk and Compliance | Information Security |
+Third-Party Risk Management
+
+[GitHub Profile](https://github.com/SABoamah)
+

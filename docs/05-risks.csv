@@ -1,0 +1,21 @@
+Risk,Asset,Scenario,Owner,Initial L,Initial I,Inherent,Current controls,Current L,Current I,Current,Target,Controls,Plan
+R01,AS01,A replayed request pays the same invoice twice,Engineering,4,5,20,Idempotency keys and daily totals,2,5,10,5,A.5.8 A.8.26 A.8.29,T01
+R02,AS02,Unapproved operators change settlement permissions,Identity lead,4,5,20,MFA and sign-in alerts but no complete review,3,5,15,5,A.5.2 A.5.15 A.5.18 A.5.36 A.8.2 A.8.5 A.8.18,T02
+R03,AS03,A user sees another merchant’s balance,Product,3,4,12,Tenant boundary checks,2,4,8,4,A.8.3 A.8.27,T03
+R04,AS04,Unmatched postings conceal a shortfall,Finance,3,5,15,Daily three-way reconciliation,2,5,10,5,A.5.3 A.5.33 A.8.34,T04
+R05,AS05,Gateway outage delays payroll,Payments,4,5,20,Queued instructions and manual prioritisation,3,5,15,5,A.5.29 A.8.6 A.8.14,T05
+R06,AS06,A stale restore loses pending payments,Platform,3,5,15,Immutable copy and journal replay,2,5,10,5,A.5.30 A.7.10 A.8.13,T06
+R07,AS07,An unreviewed location change exposes identity records,Procurement,3,4,12,Contract notice and encrypted uploads,3,4,12,4,A.5.14 A.5.19 A.5.20 A.5.22,T07
+R08,AS08,A support export discloses customer details,Privacy lead,3,4,12,Masked views and export logging,2,4,8,4,A.5.12 A.5.13 A.5.34 A.6.3 A.6.4 A.8.10 A.8.12,T08
+R09,AS09,A code change bypasses peer review,Engineering,3,4,12,Protected branches and pipeline checks,2,4,8,4,A.6.6 A.8.4 A.8.19 A.8.25 A.8.28 A.8.32,T09
+R10,AS10,A compromised package changes payment logic,Release lead,3,4,12,Version pins and signed builds,2,4,8,4,A.5.7 A.5.21 A.5.32 A.8.8,T10
+R11,AS11,A lost laptop exposes cached files,IT lead,3,4,12,Disk encryption and remote lock,2,4,8,4,A.5.9 A.7.8 A.7.9 A.7.13 A.7.14 A.8.1 A.8.7 A.8.23,T11
+R12,AS12,Missing timestamps impede fraud investigation,Security operations,3,4,12,Central collection and time sync,2,4,8,4,A.5.28 A.8.15 A.8.16 A.8.17,T12
+R13,AS13,A contractor retains access after departure,People lead,3,4,12,HR feed and manual fallback,2,4,8,4,A.5.11 A.5.16 A.6.1 A.6.2 A.6.5,T13
+R14,AS14,An unattended visitor views a live support screen,Facilities,3,3,9,Escorted entry and screen locks,2,3,6,3,A.7.1 A.7.2 A.7.3 A.7.4 A.7.6 A.7.7,T14
+R15,AS15,Late assessment delays customer warnings,Incident lead,3,5,15,On-call rota and reporting checklist,2,5,10,5,A.5.5 A.5.6 A.5.24 A.5.25 A.5.26 A.5.27 A.6.8,T15
+R16,AS16,An unintended public route exposes private services,Platform,3,5,15,Segmentation and deployment checks,2,5,10,5,A.5.23 A.7.12 A.8.9 A.8.20 A.8.21 A.8.22,T16
+R17,AS17,Live identifiers reach training data,Data lead,3,4,12,Synthetic fixtures and masking,2,4,8,4,A.5.10 A.8.11 A.8.31 A.8.33,T17
+R18,AS18,Excessive key permissions expose signed instructions,Security lead,3,5,15,Separate custodians and managed keys,2,5,10,5,A.5.17 A.8.24,T18
+R19,AS19,An obsolete runbook sends staff to an old reporting route,ISMS lead,3,3,9,Version history and controlled links,2,3,6,3,A.5.1 A.5.4 A.5.31 A.5.35 A.5.37,T19
+R20,AS20,Flooding cuts off both London duty officers,Operations,3,4,12,Remote working and regional deputies,2,4,8,4,A.6.7 A.7.5 A.7.11,T20

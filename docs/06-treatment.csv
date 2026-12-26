@@ -1,0 +1,21 @@
+Plan,Risk,Approach,Success test,Owner,Due,Target,Decision,Controls
+T01,R01,Reduce,Replay 50 repeated keys and verify one posting per key,Engineering,2027-03-31,5,CRO review pending. No acceptance,A.5.8 A.8.26 A.8.29
+T02,R02,Reduce,Reconcile every admin to approval and pass two monthly reviews,Identity lead,2027-02-28,5,CRO review pending. No acceptance,A.5.2 A.5.15 A.5.18 A.5.36 A.8.2 A.8.5 A.8.18
+T03,R03,Retain and monitor,Test all cross-tenant routes with paired synthetic accounts,Product,2027-03-31,4,Owner accepted 18 Dec 2026 to 31 Mar 2027,A.8.3 A.8.27
+T04,R04,Reduce,"Compare ledger, settlement file and safeguarded balance for ten days",Finance,2027-03-31,5,CRO review pending. No acceptance,A.5.3 A.5.33 A.8.34
+T05,R05,Reduce,Clear a peak payroll backlog inside four hours with no duplicate,Payments,2027-01-31,5,CRO review pending. No acceptance,A.5.29 A.8.6 A.8.14
+T06,R06,Reduce,Recover the latest checkpoint and prove no missing journal IDs,Platform,2027-01-31,5,CRO review pending. No acceptance,A.5.30 A.7.10 A.8.13
+T07,R07,Reduce,Confirm processing locations against subcontractor attestations,Procurement,2027-01-15,4,CRO review pending. No acceptance,A.5.14 A.5.19 A.5.20 A.5.22
+T08,R08,Retain and monitor,Check ten exports for minimisation and expiry,Privacy lead,2027-03-31,4,Owner accepted 18 Dec 2026 to 31 Mar 2027,A.5.12 A.5.13 A.5.34 A.6.3 A.6.4 A.8.10 A.8.12
+T09,R09,Retain and monitor,Trace deployments to independent approval,Engineering,2027-03-31,4,Owner accepted 18 Dec 2026 to 31 Mar 2027,A.6.6 A.8.4 A.8.19 A.8.25 A.8.28 A.8.32
+T10,R10,Retain and monitor,Verify component signatures and block unsigned builds in a test run,Release lead,2027-03-31,4,Owner accepted 18 Dec 2026 to 31 Mar 2027,A.5.7 A.5.21 A.5.32 A.8.8
+T11,R11,Retain and monitor,Reconcile all enrolled devices to encryption reports,IT lead,2027-03-31,4,Owner accepted 18 Dec 2026 to 31 Mar 2027,A.5.9 A.7.8 A.7.9 A.7.13 A.7.14 A.8.1 A.8.7 A.8.23
+T12,R12,Retain and monitor,Compare event times across five sources and test alert delivery,Security operations,2027-03-31,4,Owner accepted 18 Dec 2026 to 31 Mar 2027,A.5.28 A.8.15 A.8.16 A.8.17
+T13,R13,Retain and monitor,Match agency records to disablement times weekly,People lead,2027-03-31,4,Owner accepted 18 Dec 2026 to 31 Mar 2027,A.5.11 A.5.16 A.6.1 A.6.2 A.6.5
+T14,R14,Retain and monitor,Compare visitor records to host sign-outs for ten visits,Facilities,2027-03-31,3,Owner accepted 18 Dec 2026 to 31 Mar 2027,A.7.1 A.7.2 A.7.3 A.7.4 A.7.6 A.7.7
+T15,R15,Reduce,Run timed reporting exercise across all shifts,Incident lead,2027-03-31,5,CRO review pending. No acceptance,A.5.5 A.5.6 A.5.24 A.5.25 A.5.26 A.5.27 A.6.8
+T16,R16,Reduce,Review all route changes against the approved network map,Platform,2027-03-31,5,CRO review pending. No acceptance,A.5.23 A.7.12 A.8.9 A.8.20 A.8.21 A.8.22
+T17,R17,Retain and monitor,Sample ten datasets and confirm no real customer IDs,Data lead,2027-03-31,4,Owner accepted 18 Dec 2026 to 31 Mar 2027,A.5.10 A.8.11 A.8.31 A.8.33
+T18,R18,Reduce,Review grants and test emergency revocation with a dummy key,Security lead,2027-03-31,5,CRO review pending. No acceptance,A.5.17 A.8.24
+T19,R19,Retain and monitor,Check every duty bookmark resolves to the approved runbook,ISMS lead,2027-03-31,3,Owner accepted 18 Dec 2026 to 31 Mar 2027,A.5.1 A.5.4 A.5.31 A.5.35 A.5.37
+T20,R20,Retain and monitor,Test remote handover without access to London,Operations,2027-03-31,4,Owner accepted 18 Dec 2026 to 31 Mar 2027,A.6.7 A.7.5 A.7.11

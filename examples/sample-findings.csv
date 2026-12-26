@@ -1,0 +1,2 @@
+ID,Grade,Clause,Control,Risk,Evidence,Finding,Correction,Cause,Action,Owner,Due,Effectiveness,Status
+OFI02,OFI,8.1,A.5.24,R15,E12,Store one exercise timeline,Retain separate logs,Two teams use separate templates,Publish combined timeline,Incident lead,2027-03-01,Check both decisions are timestamped,Proposed

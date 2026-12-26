@@ -1,0 +1,21 @@
+Asset,Name,Owner,Location,Class,Confidentiality,Integrity,Availability
+AS01,Payment API,Engineering,UK South,Restricted,High,High,High
+AS02,Admin directory,Identity lead,Identity SaaS,Restricted,High,High,High
+AS03,Merchant portal,Product,UK South,Confidential,Medium,High,High
+AS04,Ledger database,Finance,UK South,Restricted,High,High,High
+AS05,Sponsor gateway,Payments,Sponsor bank,Restricted,High,High,High
+AS06,Recovery vault,Platform,UK West,Restricted,High,High,High
+AS07,Screening supplier,Procurement,Supplier UK,Restricted,High,High,Medium
+AS08,Support tickets,Privacy lead,Support SaaS,Restricted,High,High,Medium
+AS09,Source repository,Engineering,Private Git,Confidential,Medium,High,Medium
+AS10,Build pipeline,Release lead,Build tenant,Restricted,High,High,Medium
+AS11,Staff laptops,IT lead,UK remote,Confidential,Medium,Medium,Medium
+AS12,Security logs,Security operations,UK South,Restricted,High,High,High
+AS13,Personnel feed,People lead,HR SaaS,Confidential,Medium,High,Medium
+AS14,London office,Facilities,London,Internal,Medium,Medium,Medium
+AS15,Incident register,Incident lead,Case SaaS,Confidential,Medium,High,High
+AS16,Cloud network,Platform,UK South,Restricted,High,High,High
+AS17,Analytics workspace,Data lead,UK South,Confidential,Medium,High,Medium
+AS18,Key service,Security lead,UK South,Restricted,High,High,High
+AS19,Policy library,ISMS lead,Staff intranet,Internal,Medium,Medium,Medium
+AS20,Continuity roster,Operations,Staff intranet,Confidential,Medium,High,High

@@ -1,0 +1,94 @@
+Control,Working label,Applicable,Rationale,Status,Owner,Risk,Evidence sought or reference
+A.5.1,Policies,Yes,Policies addresses this scenario: an obsolete runbook sends staff to an old reporting route.,Implemented,ISMS lead,R19,Approved policy index
+A.5.2,Accountability,Yes,Accountability addresses this scenario: unapproved operators change settlement permissions.,Implemented,Identity lead,R02,Signed entitlement owner matrix
+A.5.3,Conflicting duties,Yes,Conflicting duties addresses this scenario: unmatched postings conceal a shortfall.,Implemented,Finance,R04,Maker and checker role comparison
+A.5.4,Management duties,Yes,Management duties addresses this scenario: an obsolete runbook sends staff to an old reporting route.,Implemented,ISMS lead,R19,Manager briefing confirmations
+A.5.5,Authority contacts,Yes,Authority contacts addresses this scenario: late assessment delays customer warnings.,Implemented,Incident lead,R15,Duty officer contact check
+A.5.6,Industry contacts,Yes,Industry contacts addresses this scenario: late assessment delays customer warnings.,Implemented,Incident lead,R15,Payments forum alerts log
+A.5.7,Threat intelligence,Yes,Threat intelligence addresses this scenario: a compromised package changes payment logic.,Implemented,Release lead,R10,Dependency advisory triage
+A.5.8,Project security,Yes,Project security addresses this scenario: a replayed request pays the same invoice twice.,Implemented,Engineering,R01,API release risk assessment
+A.5.9,Asset inventory,Yes,Asset inventory addresses this scenario: a lost laptop exposes cached files.,Implemented,IT lead,R11,Device reconciliation
+A.5.10,Permitted use,Yes,Permitted use addresses this scenario: live identifiers reach training data.,Implemented,Data lead,R17,Staff use declarations
+A.5.11,Asset returns,Yes,Asset returns addresses this scenario: a contractor retains access after departure.,Implemented,People lead,R13,Leaver equipment receipts
+A.5.12,Classification,Yes,Classification addresses this scenario: a support export discloses customer details.,Implemented,Privacy lead,R08,Ticket sensitivity scheme
+A.5.13,Labelling,Yes,Labelling addresses this scenario: a support export discloses customer details.,Implemented,Privacy lead,R08,Restricted case labels
+A.5.14,Transfers,Yes,Transfers addresses this scenario: an unreviewed location change exposes identity records.,Implemented,Procurement,R07,Encrypted handoff receipt
+A.5.15,Access rules,Yes,Access rules addresses this scenario: unapproved operators change settlement permissions.,Implemented,Identity lead,R02,Access standard
+A.5.16,Identity lifecycle,Yes,Identity lifecycle addresses this scenario: a contractor retains access after departure.,Implemented,People lead,R13,HR to directory match
+A.5.17,Authentication secrets,Yes,Authentication secrets addresses this scenario: excessive key permissions expose signed instructions.,Implemented,Security lead,R18,Vault enrolment records
+A.5.18,Access entitlement review,Yes,Access entitlement review addresses this scenario: unapproved operators change settlement permissions.,Partial,Identity lead,R02,E02 monthly review gap
+A.5.19,Supplier governance,Yes,Supplier governance addresses this scenario: an unreviewed location change exposes identity records.,Implemented,Procurement,R07,Provider assessment
+A.5.20,Supplier terms,Yes,Supplier terms addresses this scenario: an unreviewed location change exposes identity records.,Implemented,Procurement,R07,Signed location schedule
+A.5.21,Technology supply chain,Yes,Technology supply chain addresses this scenario: a compromised package changes payment logic.,Implemented,Release lead,R10,Component inventory
+A.5.22,Provider changes,Yes,Provider changes addresses this scenario: an unreviewed location change exposes identity records.,Partial,Procurement,R07,E04 change register
+A.5.23,Cloud lifecycle,Yes,Cloud lifecycle addresses this scenario: an unintended public route exposes private services.,Implemented,Platform,R16,Cloud exit rehearsal
+A.5.24,Incident preparation,Yes,Incident preparation addresses this scenario: late assessment delays customer warnings.,Implemented,Incident lead,R15,Escalation rota
+A.5.25,Event triage,Yes,Event triage addresses this scenario: late assessment delays customer warnings.,Implemented,Incident lead,R15,Impact decision sheet
+A.5.26,Response,Yes,Response addresses this scenario: late assessment delays customer warnings.,Implemented,Incident lead,R15,Containment chronology
+A.5.27,Learning,Yes,Learning addresses this scenario: late assessment delays customer warnings.,Implemented,Incident lead,R15,Post-incident minutes
+A.5.28,Evidence custody,Yes,Evidence custody addresses this scenario: missing timestamps impede fraud investigation.,Implemented,Security operations,R12,Sealed export register
+A.5.29,Security during disruption,Yes,Security during disruption addresses this scenario: gateway outage delays payroll.,Implemented,Payments,R05,Emergency payment approvals
+A.5.30,Technology recovery,Yes,Technology recovery addresses this scenario: a stale restore loses pending payments.,Partial,Platform,R06,E03 restore log
+A.5.31,Obligations,Yes,Obligations addresses this scenario: an obsolete runbook sends staff to an old reporting route.,Implemented,ISMS lead,R19,Regulatory change record
+A.5.32,Intellectual property,Yes,Intellectual property addresses this scenario: a compromised package changes payment logic.,Implemented,Release lead,R10,Licence review
+A.5.33,Record protection,Yes,Record protection addresses this scenario: unmatched postings conceal a shortfall.,Implemented,Finance,R04,Ledger retention settings
+A.5.34,Personal information,Yes,Personal information addresses this scenario: a support export discloses customer details.,Implemented,Privacy lead,R08,Privacy assessment
+A.5.35,Independent review,Yes,Independent review addresses this scenario: an obsolete runbook sends staff to an old reporting route.,Implemented,ISMS lead,R19,Audit mandate
+A.5.36,Policy compliance,Yes,Policy compliance addresses this scenario: unapproved operators change settlement permissions.,Partial,Identity lead,R02,E02 exception report
+A.5.37,Operating procedures,Yes,Operating procedures addresses this scenario: an obsolete runbook sends staff to an old reporting route.,Implemented,ISMS lead,R19,Published duty guide
+A.6.1,Screening,Yes,Screening addresses this scenario: a contractor retains access after departure.,Implemented,People lead,R13,Role-based vetting record
+A.6.2,Employment terms,Yes,Employment terms addresses this scenario: a contractor retains access after departure.,Implemented,People lead,R13,Signed staff terms
+A.6.3,Awareness,Yes,Awareness addresses this scenario: a support export discloses customer details.,Implemented,Privacy lead,R08,E05 learning report
+A.6.4,Disciplinary process,Yes,Disciplinary process addresses this scenario: a support export discloses customer details.,Implemented,Privacy lead,R08,HR case protocol
+A.6.5,Responsibilities after exit,Yes,Responsibilities after exit addresses this scenario: a contractor retains access after departure.,Implemented,People lead,R13,Departure briefing
+A.6.6,Confidentiality agreements,Yes,Confidentiality agreements addresses this scenario: a code change bypasses peer review.,Implemented,Engineering,R09,Developer undertaking
+A.6.7,Remote working,Yes,Remote working addresses this scenario: flooding cuts off both london duty officers.,Implemented,Operations,R20,Remote access check
+A.6.8,Event reporting,Yes,Event reporting addresses this scenario: late assessment delays customer warnings.,Implemented,Incident lead,R15,Duty channel exercise
+A.7.1,Site boundaries,Yes,Site boundaries addresses this scenario: an unattended visitor views a live support screen.,Implemented,Facilities,R14,Office boundary diagram
+A.7.2,Entry restrictions,Yes,Entry restrictions addresses this scenario: an unattended visitor views a live support screen.,Implemented,Facilities,R14,Visitor badge log
+A.7.3,Room protection,Yes,Room protection addresses this scenario: an unattended visitor views a live support screen.,Implemented,Facilities,R14,Locked storage inspection
+A.7.4,Premises monitoring,Yes,Premises monitoring addresses this scenario: an unattended visitor views a live support screen.,Implemented,Facilities,R14,Landlord monitoring assurance
+A.7.5,Environmental threats,Yes,Environmental threats addresses this scenario: flooding cuts off both london duty officers.,Implemented,Operations,R20,Flood disruption exercise
+A.7.6,Secure work areas,Yes,Secure work areas addresses this scenario: an unattended visitor views a live support screen.,Implemented,Facilities,R14,Operations room rules
+A.7.7,Clear desk and screen,Yes,Clear desk and screen addresses this scenario: an unattended visitor views a live support screen.,Implemented,Facilities,R14,Walkthrough sheet
+A.7.8,Equipment placement,Yes,Equipment placement addresses this scenario: a lost laptop exposes cached files.,Implemented,IT lead,R11,Privacy screen check
+A.7.9,Off-site assets,Yes,Off-site assets addresses this scenario: a lost laptop exposes cached files.,Implemented,IT lead,R11,Travel device inventory
+A.7.10,Storage media,Yes,Storage media addresses this scenario: a stale restore loses pending payments.,Implemented,Platform,R06,Backup media provider report
+A.7.11,Utilities,Yes,Utilities addresses this scenario: flooding cuts off both london duty officers.,Implemented,Operations,R20,Cloud power assurance
+A.7.12,Cabling,Yes,Cabling addresses this scenario: an unintended public route exposes private services.,Implemented,Platform,R16,Hosting assurance scope
+A.7.13,Equipment upkeep,Yes,Equipment upkeep addresses this scenario: a lost laptop exposes cached files.,Implemented,IT lead,R11,Service tickets
+A.7.14,Disposal and reuse,Yes,Disposal and reuse addresses this scenario: a lost laptop exposes cached files.,Implemented,IT lead,R11,Wipe certificate
+A.8.1,Endpoints,Yes,Endpoints addresses this scenario: a lost laptop exposes cached files.,Implemented,IT lead,R11,Device compliance report
+A.8.2,Privileged access,Yes,Privileged access addresses this scenario: unapproved operators change settlement permissions.,Partial,Identity lead,R02,E02 admin export
+A.8.3,Information restrictions,Yes,Information restrictions addresses this scenario: a user sees another merchant’s balance.,Implemented,Product,R03,Tenant isolation results
+A.8.4,Source access,Yes,Source access addresses this scenario: a code change bypasses peer review.,Implemented,Engineering,R09,Repository grants
+A.8.5,Secure sign-in,Yes,Secure sign-in addresses this scenario: unapproved operators change settlement permissions.,Implemented,Identity lead,R02,MFA enforcement log
+A.8.6,Capacity,Yes,Capacity addresses this scenario: gateway outage delays payroll.,Implemented,Payments,R05,Peak queue exercise
+A.8.7,Malware protection,Yes,Malware protection addresses this scenario: a lost laptop exposes cached files.,Implemented,IT lead,R11,Endpoint agent status
+A.8.8,Vulnerability handling,Yes,Vulnerability handling addresses this scenario: a compromised package changes payment logic.,Implemented,Release lead,R10,Patch exceptions report
+A.8.9,Configuration,Yes,Configuration addresses this scenario: an unintended public route exposes private services.,Implemented,Platform,R16,Approved baseline comparison
+A.8.10,Deletion,Yes,Deletion addresses this scenario: a support export discloses customer details.,Implemented,Privacy lead,R08,Export expiry log
+A.8.11,Masking,Yes,Masking addresses this scenario: live identifiers reach training data.,Implemented,Data lead,R17,Masked dataset review
+A.8.12,Leakage prevention,Yes,Leakage prevention addresses this scenario: a support export discloses customer details.,Implemented,Privacy lead,R08,Blocked upload exercise
+A.8.13,Backups,Yes,Backups addresses this scenario: a stale restore loses pending payments.,Partial,Platform,R06,E03 checkpoint report
+A.8.14,Redundancy,Yes,Redundancy addresses this scenario: gateway outage delays payroll.,Implemented,Payments,R05,Gateway failover record
+A.8.15,Event logging,Yes,Event logging addresses this scenario: missing timestamps impede fraud investigation.,Implemented,Security operations,R12,Ingestion totals
+A.8.16,Monitoring,Yes,Monitoring addresses this scenario: missing timestamps impede fraud investigation.,Implemented,Security operations,R12,Alert acknowledgement
+A.8.17,Time alignment,Yes,Time alignment addresses this scenario: missing timestamps impede fraud investigation.,Implemented,Security operations,R12,Clock drift report
+A.8.18,Administrative utilities,Yes,Administrative utilities addresses this scenario: unapproved operators change settlement permissions.,Implemented,Identity lead,R02,Tool execution log
+A.8.19,Production installs,Yes,Production installs addresses this scenario: a code change bypasses peer review.,Implemented,Engineering,R09,Deployment approval
+A.8.20,Network safeguards,Yes,Network safeguards addresses this scenario: an unintended public route exposes private services.,Implemented,Platform,R16,Route review
+A.8.21,Network service security,Yes,Network service security addresses this scenario: an unintended public route exposes private services.,Implemented,Platform,R16,Private connection terms
+A.8.22,Network separation,Yes,Network separation addresses this scenario: an unintended public route exposes private services.,Implemented,Platform,R16,Zone policy test
+A.8.23,Web filtering,Yes,Web filtering addresses this scenario: a lost laptop exposes cached files.,Implemented,IT lead,R11,Blocked category report
+A.8.24,Cryptography,Yes,Cryptography addresses this scenario: excessive key permissions expose signed instructions.,Implemented,Security lead,R18,Key policy and rotation history
+A.8.25,Secure lifecycle,Yes,Secure lifecycle addresses this scenario: a code change bypasses peer review.,Implemented,Engineering,R09,Release gate results
+A.8.26,Application requirements,Yes,Application requirements addresses this scenario: a replayed request pays the same invoice twice.,Implemented,Engineering,R01,Replay protection criteria
+A.8.27,Architecture,Yes,Architecture addresses this scenario: a user sees another merchant’s balance.,Implemented,Product,R03,Tenant boundary diagram
+A.8.28,Coding practice,Yes,Coding practice addresses this scenario: a code change bypasses peer review.,Implemented,Engineering,R09,Review checklist
+A.8.29,Testing before release,Yes,Testing before release addresses this scenario: a replayed request pays the same invoice twice.,Implemented,Engineering,R01,Duplicate request tests
+A.8.30,External development,No,All development is in-house. No supplier writes product code. Reassess before engaging a development agency.,Excluded,Engineering,R09,Supplier inventory and repository roster
+A.8.31,Environment separation,Yes,Environment separation addresses this scenario: live identifiers reach training data.,Implemented,Data lead,R17,Test account permissions
+A.8.32,Change control,Yes,Change control addresses this scenario: a code change bypasses peer review.,Implemented,Engineering,R09,E06 release records
+A.8.33,Test information,Yes,Test information addresses this scenario: live identifiers reach training data.,Implemented,Data lead,R17,Synthetic fixture inventory
+A.8.34,Audit testing safety,Yes,Audit testing safety addresses this scenario: unmatched postings conceal a shortfall.,Implemented,Finance,R04,Read-only audit authorisation

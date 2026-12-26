@@ -1,0 +1,13 @@
+Test,Clause,Risk,Control,Evidence,Procedure,Result,Observation
+WP01,4.1–4.4,R19,A.5.31,E01,"Compare context, regulatory register and both region boundaries",Pass,Signed scope includes both regions and sponsor. Flood risk recorded.
+WP02,5.1–5.3,R19,A.5.1,E07,"Inspect CEO mandate, policy and responsibility allocation",Pass,CEO signed policy and assigned budget. Committee minutes name risk and audit leads.
+WP03,6.1–6.3,R01,A.8.26,E08,Trace inventory to treatment and planned change review,Pass,20 assets and 20 risks have named owners and treatments. Target scores kept separate.
+WP04,7.5,R19,A.5.37,E09,Check controlled copies of all five policies,Pass,"Five policies have assigned owners, versions and accessible controlled copies."
+WP05,7.2–7.3,R08,A.6.3,E05,Compare all 118 completions with induction deadline,NC04,116 completions by deadline. Two late starters missed the ten-day limit.
+WP06,8.1,R02,A.8.2,E02,Reconcile three monthly populations to signed decisions,NC01,August and September each show 12 of 12. October shows 10 of 12. July baseline also shows 10 of 12.
+WP07,8.1,R06,A.5.30,E03,"Recalculate restoration, data gap and queue clearance",NC02,Start 09:00. Checkpoint 08:51. Restore 11:36. Queue reconciled 12:20. All 500 unique transfers accounted for.
+WP08,8.1,R07,A.5.22,E04,Inspect all three supplier changes for prior assessment,NC03,CH01 and CH02 assessed before implementation. CH03 moved screening support location without recorded assessment.
+WP09,8.1,R09,A.8.32,E06,Inspect every fifth release for prior peer approval,OFI01,"REL05, REL10, REL15 and REL20 each have independent approval. REL10 required a separate lookup."
+WP10,8.1,R15,A.5.24,E12,Compare incident chronology with S1 and separate notification routes,Pass,"Simulation at 09:00, sponsor at 09:32, FCA assessment opened 09:08. Privacy recorded no personal breach."
+WP11,9.1–9.3,R19,A.5.35,E10,Inspect two management packs and independent audit appointment in E07,Pass,"August and September committee records show objectives, training totals and risk exceptions."
+WP12,10.1–10.2,R19,A.5.37,E11,Trace two earlier corrections to independent checks,Pass,"Two service desk issues had owners, cause reviews and independent closure checks."
